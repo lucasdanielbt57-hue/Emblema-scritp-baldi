@@ -1,0 +1,2 @@
+# Emblema-scritp-baldi
+Bauldiii
